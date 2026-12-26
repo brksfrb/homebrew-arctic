@@ -1,6 +1,6 @@
 cask "arctic-launcher" do
-  version "0.7.6"
-  sha256 "f1c516366ad81d875b68e9ae8681f0dd29788a3966b1f359f373993f1be48c73"
+  version "0.7.10"
+  sha256 "ac5b2a7d431a3303ee2c0ef247ff76c8bbd9e865618aa2d819efe9638de08ce8"
 
   url "https://github.com/brksfrb/arctic-launcher/releases/download/v#{version}/arctic-launcher-macos.zip"
   name "Arctic Launcher"
